@@ -1,0 +1,348 @@
+{
+  "source": {
+    "fileKey": "S2wtRaFzP3Fh2roVMrcZHG",
+    "footerNodeId": "6:11738"
+  },
+  "namingOrder": [
+    "prefix",
+    "type",
+    "component",
+    "role",
+    "variant",
+    "target",
+    "state"
+  ],
+  "collections": {
+    "ref": {
+      "id": "VariableCollectionId:2003:4261",
+      "name": "Shop · Reference",
+      "variables": [
+        {
+          "id": "VariableID:2003:4264",
+          "name": "shop/ref/color/white",
+          "type": "COLOR",
+          "webCodeSyntax": "var(--shop-ref-color-white)",
+          "value": {
+            "r": 1,
+            "g": 1,
+            "b": 1,
+            "a": 1
+          }
+        },
+        {
+          "id": "VariableID:2003:4267",
+          "name": "shop/ref/color/neutral-757575",
+          "type": "COLOR",
+          "webCodeSyntax": "var(--shop-ref-color-neutral-757575)",
+          "value": {
+            "r": 0.4588235318660736,
+            "g": 0.4588235318660736,
+            "b": 0.4588235318660736,
+            "a": 1
+          }
+        },
+        {
+          "id": "VariableID:2003:4269",
+          "name": "shop/ref/color/blue-1976d2",
+          "type": "COLOR",
+          "webCodeSyntax": "var(--shop-ref-color-blue-1976d2)",
+          "value": {
+            "r": 0.09803921729326248,
+            "g": 0.4627451002597809,
+            "b": 0.8235294222831726,
+            "a": 1
+          }
+        },
+        {
+          "id": "VariableID:2003:4271",
+          "name": "shop/ref/radius/4",
+          "type": "FLOAT",
+          "webCodeSyntax": "var(--shop-ref-radius-4)",
+          "value": 4
+        },
+        {
+          "id": "VariableID:2003:4274",
+          "name": "shop/ref/spacing/0",
+          "type": "FLOAT",
+          "webCodeSyntax": "var(--shop-ref-spacing-0)",
+          "value": 0
+        },
+        {
+          "id": "VariableID:2003:4277",
+          "name": "shop/ref/spacing/24",
+          "type": "FLOAT",
+          "webCodeSyntax": "var(--shop-ref-spacing-24)",
+          "value": 24
+        },
+        {
+          "id": "VariableID:2003:4280",
+          "name": "shop/ref/spacing/8",
+          "type": "FLOAT",
+          "webCodeSyntax": "var(--shop-ref-spacing-8)",
+          "value": 8
+        },
+        {
+          "id": "VariableID:2003:4283",
+          "name": "shop/ref/spacing/11",
+          "type": "FLOAT",
+          "webCodeSyntax": "var(--shop-ref-spacing-11)",
+          "value": 11
+        },
+        {
+          "id": "VariableID:2003:4286",
+          "name": "shop/ref/typography/font-size/16",
+          "type": "FLOAT",
+          "webCodeSyntax": "var(--shop-ref-typography-font-size-16)",
+          "value": 16
+        }
+      ]
+    },
+    "sys": {
+      "id": "VariableCollectionId:2003:4262",
+      "name": "Shop · System",
+      "variables": [
+        {
+          "id": "VariableID:2003:4265",
+          "name": "shop/sys/color/surface",
+          "type": "COLOR",
+          "webCodeSyntax": "var(--shop-sys-color-surface)",
+          "alias": "shop/ref/color/white"
+        },
+        {
+          "id": "VariableID:2003:4268",
+          "name": "shop/sys/color/neutral-action",
+          "type": "COLOR",
+          "webCodeSyntax": "var(--shop-sys-color-neutral-action)",
+          "alias": "shop/ref/color/neutral-757575"
+        },
+        {
+          "id": "VariableID:2003:4270",
+          "name": "shop/sys/color/primary",
+          "type": "COLOR",
+          "webCodeSyntax": "var(--shop-sys-color-primary)",
+          "alias": "shop/ref/color/blue-1976d2"
+        },
+        {
+          "id": "VariableID:2003:4272",
+          "name": "shop/sys/radius/corner-small",
+          "type": "FLOAT",
+          "webCodeSyntax": "var(--shop-sys-radius-corner-small)",
+          "alias": "shop/ref/radius/4"
+        },
+        {
+          "id": "VariableID:2003:4275",
+          "name": "shop/sys/spacing/none",
+          "type": "FLOAT",
+          "webCodeSyntax": "var(--shop-sys-spacing-none)",
+          "alias": "shop/ref/spacing/0"
+        },
+        {
+          "id": "VariableID:2003:4278",
+          "name": "shop/sys/spacing/extra-large",
+          "type": "FLOAT",
+          "webCodeSyntax": "var(--shop-sys-spacing-extra-large)",
+          "alias": "shop/ref/spacing/24"
+        },
+        {
+          "id": "VariableID:2003:4281",
+          "name": "shop/sys/spacing/extra-small",
+          "type": "FLOAT",
+          "webCodeSyntax": "var(--shop-sys-spacing-extra-small)",
+          "alias": "shop/ref/spacing/8"
+        },
+        {
+          "id": "VariableID:2003:4284",
+          "name": "shop/sys/spacing/inset-11",
+          "type": "FLOAT",
+          "webCodeSyntax": "var(--shop-sys-spacing-inset-11)",
+          "alias": "shop/ref/spacing/11"
+        },
+        {
+          "id": "VariableID:2003:4287",
+          "name": "shop/sys/typography/button-label-size",
+          "type": "FLOAT",
+          "webCodeSyntax": "var(--shop-sys-typography-button-label-size)",
+          "alias": "shop/ref/typography/font-size/16"
+        }
+      ]
+    },
+    "comp": {
+      "id": "VariableCollectionId:2003:4263",
+      "name": "Shop · Component",
+      "variables": [
+        {
+          "id": "VariableID:2003:4266",
+          "name": "shop/comp/button/color/secondary/container/default",
+          "type": "COLOR",
+          "webCodeSyntax": "var(--shop-comp-button-color-secondary-container-default)",
+          "alias": "shop/sys/color/surface"
+        },
+        {
+          "id": "VariableID:2003:4273",
+          "name": "shop/comp/button/radius/container/default",
+          "type": "FLOAT",
+          "webCodeSyntax": "var(--shop-comp-button-radius-container-default)",
+          "alias": "shop/sys/radius/corner-small"
+        },
+        {
+          "id": "VariableID:2003:4276",
+          "name": "shop/comp/button/spacing/container-padding/default",
+          "type": "FLOAT",
+          "webCodeSyntax": "var(--shop-comp-button-spacing-container-padding-default)",
+          "alias": "shop/sys/spacing/none"
+        },
+        {
+          "id": "VariableID:2003:4279",
+          "name": "shop/comp/button/spacing/container-gap/default",
+          "type": "FLOAT",
+          "webCodeSyntax": "var(--shop-comp-button-spacing-container-gap-default)",
+          "alias": "shop/sys/spacing/extra-large"
+        },
+        {
+          "id": "VariableID:2003:4282",
+          "name": "shop/comp/button/spacing/content-gap/default",
+          "type": "FLOAT",
+          "webCodeSyntax": "var(--shop-comp-button-spacing-content-gap-default)",
+          "alias": "shop/sys/spacing/extra-small"
+        },
+        {
+          "id": "VariableID:2003:4285",
+          "name": "shop/comp/button/spacing/content-padding-vertical/default",
+          "type": "FLOAT",
+          "webCodeSyntax": "var(--shop-comp-button-spacing-content-padding-vertical-default)",
+          "alias": "shop/sys/spacing/inset-11"
+        },
+        {
+          "id": "VariableID:2003:4288",
+          "name": "shop/comp/button/color/secondary/outline/default",
+          "type": "COLOR",
+          "webCodeSyntax": "var(--shop-comp-button-color-secondary-outline-default)",
+          "alias": "shop/sys/color/neutral-action"
+        },
+        {
+          "id": "VariableID:2003:4289",
+          "name": "shop/comp/button/color/secondary/label/default",
+          "type": "COLOR",
+          "webCodeSyntax": "var(--shop-comp-button-color-secondary-label-default)",
+          "alias": "shop/sys/color/neutral-action"
+        },
+        {
+          "id": "VariableID:2003:4290",
+          "name": "shop/comp/button/color/primary/outline/default",
+          "type": "COLOR",
+          "webCodeSyntax": "var(--shop-comp-button-color-primary-outline-default)",
+          "alias": "shop/sys/color/primary"
+        },
+        {
+          "id": "VariableID:2003:4291",
+          "name": "shop/comp/button/color/primary/label/default",
+          "type": "COLOR",
+          "webCodeSyntax": "var(--shop-comp-button-color-primary-label-default)",
+          "alias": "shop/sys/color/primary"
+        }
+      ]
+    }
+  },
+  "textStyle": {
+    "id": "S:8e9d833bed95c8e53239efbaf030f5fb41cc7a34,",
+    "name": "shop/sys/typography/button-label",
+    "font": {
+      "family": "Roboto",
+      "style": "Bold",
+      "size": 16
+    },
+    "lineHeight": {
+      "unit": "PIXELS",
+      "value": 24
+    },
+    "letterSpacing": {
+      "unit": "PIXELS",
+      "value": 0.15000000596046448
+    },
+    "textCase": "ORIGINAL",
+    "textDecoration": "NONE",
+    "bindings": {
+      "fontSize": "shop/sys/typography/button-label-size"
+    }
+  },
+  "effectStyles": [],
+  "instances": [
+    {
+      "nodeId": "6:11729",
+      "label": "上一頁",
+      "bindings": {
+        "itemSpacing": "shop/comp/button/spacing/container-gap/default",
+        "paddingLeft": "shop/comp/button/spacing/container-padding/default",
+        "paddingTop": "shop/comp/button/spacing/container-padding/default",
+        "paddingRight": "shop/comp/button/spacing/container-padding/default",
+        "paddingBottom": "shop/comp/button/spacing/container-padding/default",
+        "topLeftRadius": "shop/comp/button/radius/container/default",
+        "topRightRadius": "shop/comp/button/radius/container/default",
+        "bottomLeftRadius": "shop/comp/button/radius/container/default",
+        "bottomRightRadius": "shop/comp/button/radius/container/default",
+        "fills": [
+          "shop/comp/button/color/secondary/container/default"
+        ],
+        "strokes": [
+          "shop/comp/button/color/secondary/outline/default"
+        ]
+      },
+      "content": {
+        "nodeId": "I6:11729;47:855",
+        "bindings": {
+          "itemSpacing": "shop/comp/button/spacing/content-gap/default",
+          "paddingLeft": "shop/comp/button/spacing/container-padding/default",
+          "paddingTop": "shop/comp/button/spacing/content-padding-vertical/default",
+          "paddingRight": "shop/comp/button/spacing/container-padding/default",
+          "paddingBottom": "shop/comp/button/spacing/content-padding-vertical/default"
+        }
+      },
+      "text": {
+        "nodeId": "I6:11729;47:857",
+        "textStyle": "shop/sys/typography/button-label",
+        "bindings": {
+          "fills": [
+            "shop/comp/button/color/secondary/label/default"
+          ]
+        }
+      }
+    },
+    {
+      "nodeId": "6:11728",
+      "label": "儲存",
+      "bindings": {
+        "itemSpacing": "shop/comp/button/spacing/container-gap/default",
+        "paddingLeft": "shop/comp/button/spacing/container-padding/default",
+        "paddingTop": "shop/comp/button/spacing/container-padding/default",
+        "paddingRight": "shop/comp/button/spacing/container-padding/default",
+        "paddingBottom": "shop/comp/button/spacing/container-padding/default",
+        "topLeftRadius": "shop/comp/button/radius/container/default",
+        "topRightRadius": "shop/comp/button/radius/container/default",
+        "bottomLeftRadius": "shop/comp/button/radius/container/default",
+        "bottomRightRadius": "shop/comp/button/radius/container/default",
+        "strokes": [
+          "shop/comp/button/color/primary/outline/default"
+        ]
+      },
+      "content": {
+        "nodeId": "I6:11728;47:855",
+        "bindings": {
+          "itemSpacing": "shop/comp/button/spacing/content-gap/default",
+          "paddingLeft": "shop/comp/button/spacing/container-padding/default",
+          "paddingTop": "shop/comp/button/spacing/content-padding-vertical/default",
+          "paddingRight": "shop/comp/button/spacing/container-padding/default",
+          "paddingBottom": "shop/comp/button/spacing/content-padding-vertical/default"
+        }
+      },
+      "text": {
+        "nodeId": "I6:11728;47:857",
+        "textStyle": "shop/sys/typography/button-label",
+        "bindings": {
+          "fills": [
+            "shop/comp/button/color/primary/label/default"
+          ]
+        }
+      }
+    }
+  ]
+}
